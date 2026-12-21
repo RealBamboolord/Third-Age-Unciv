@@ -57,7 +57,10 @@
 		"strength": 1,
 		"rangedStrength": 25,
 		"range": 5,
-		"uniques": ["Unbuildable", "[-100]% maintenance costs", "[+50]% Strength <during the [Third Age]>", 
+		"uniques": ["Unbuildable", "[-100]% maintenance costs", 
+			"[+50]% Strength <during the [Beginning of Third Age]>", 
+			"[+50]% Strength <during the [Fall of Numenorean Kingdoms]>", 
+			"[+50]% Strength <during the [War of the Ring]>", 
 			"[+100]% Strength <during the [Fourth Age]>", "Will not be displayed in Civilopedia"],
 		"attackSound": "torpedo"
 	},
@@ -72,8 +75,14 @@
 			"Unbuildable",
 			"Cannot attack",
 			"[+1] Sight <starting from the [Second Age]>",
-			"[+1] Range <starting from the [Third Age]>",
-			"[+1] Sight <starting from the [Third Age]>",
+
+			"[+1] Sight <during the [Beginning of Third Age]>", 
+			"[+1] Sight <during the [Fall of Numenorean Kingdoms]>", 
+			"[+1] Sight <during the [War of the Ring]>", 
+			"[+1] Sight <during the [Beginning of Third Age]>", 
+			"[+1] Sight <during the [Fall of Numenorean Kingdoms]>", 
+			"[+1] Sight <during the [War of the Ring]>", 
+
 			"[+1] Range <starting from the [Fourth Age]>",
 		]
 	},
@@ -111,7 +120,7 @@
 		"strength": 5,
 		"rangedStrength": 10,
 		"cost": 75,
-		"uniques": ["Unbuildable","[+25]% Strength <when fighting in [Desert] tiles>","[+50]% Strength when stacked with [Mumakil]","Can transform to [Haradrim Archer]"],
+		"uniques": ["Unbuildable","[+25]% Strength <when fighting in [Desert] tiles>","[+50]% Strength <when stacked with a [Mumakil] unit>","Can transform to [Haradrim Archer]"],
 		"attackSound": "arrow",
 	},
 	
@@ -199,7 +208,7 @@
 		"movement": 4,
 		"strength": 14,
 		"promotions": ["Hero"],
-		"uniques": ["Unbuildable", "[300]% Strength <vs [Witch-King] units>"],
+		"uniques": ["Unbuildable", "[300]% Strength <vs [Witch-king] units>"],
 	},
 	{
 		"name": "Theoden",
@@ -479,7 +488,7 @@
 		"movement": 2,
 		"strength": 13,
 		"cost": 56,
-		"obsoleteTech": "Iron Working",
+		"obsoleteTech": "Civil Service",
 		"upgradesTo": "Pikeman",
 		"attackSound": "metalhit"
 	},
@@ -492,7 +501,7 @@
 		"strength": 20,
 		"cost": 80,
 		"requiredTech": "Iron Working",
-		"obsoleteTech": "Steel",
+		"obsoleteTech": "Metallurgy",
 		"upgradesTo": "Dead Man of Dunharrow",
 		"uniques": ["Ignores terrain cost"],
 		"upgradesTo": "Longswordsman",
@@ -511,7 +520,7 @@
 			"[+1000]% Strength <when defending>",
 			"Can pass through impassable tiles","All tiles cost 1 movement",
 			"Can see invisible [All] units","[-2] Sight",
-			"[-20]% Strength for enemy [Military] units in adjacent [All] tiles","Can only attack [Miltary] units",
+			"[-20]% Strength for enemy [Military] units in adjacent [All] tiles","Can only attack [Military] units",
 			"Unit will heal every turn, even if it performs an action","[-25] HP when healing","[-5] HP when healing <in [Friendly Land] tiles>",
 			"Never appears as a Barbarian unit",
 			"Unbuildable <in cities without a [Dead Supply]>"
@@ -543,7 +552,7 @@
 		"strength": 5,
 		"cost": 25,
 		"upgradesTo": "Explorer",
-		"uniques": ["May upgrade to [Archer] through ruins-like effects", "Never appears as a Barbarian unit","Ignores terrain cost","[+33]% Strength when stacked with [Settler]","[+33]% Strength <vs [Barbarian] units> <when defending>"],
+		"uniques": ["May upgrade to [Archer] through ruins-like effects", "Never appears as a Barbarian unit","Ignores terrain cost","[+33]% Strength <when stacked with a [Settler] unit>","[+33]% Strength <vs [Barbarian] units> <when defending>"],
 		"attackSound": "nonmetalhit",
 	},
 	{
@@ -569,7 +578,7 @@
 		"strength": 5,
 		"cost": 25,
 		"upgradesTo": "Explorer",
-		"uniques": ["May upgrade to [Archer] through ruins-like effects", "Ignores terrain cost","[+33]% Strength when stacked with [Settler]","[+33]% Strength <vs [Barbarian] units> <when defending>"],
+		"uniques": ["May upgrade to [Archer] through ruins-like effects", "Ignores terrain cost","[+33]% Strength <when stacked with a [Settler] unit>","[+33]% Strength <vs [Barbarian] units> <when defending>"],
 		"attackSound": "nonmetalhit"
 	},
 	{
@@ -606,7 +615,7 @@
 		"rangedStrength": 7,
 		"cost": 40,
 		"requiredTech": "Archery",
-		"obsoleteTech": "Construction",
+		"obsoleteTech": "Ballistics",
 		"upgradesTo": "Composite Bowman",
 		"attackSound": "arrow"
 	},
@@ -620,7 +629,7 @@
 		"rangedStrength": 6,
 		"cost": 40,
 		"requiredTech": "Archery",
-		"obsoleteTech": "Construction",
+		"obsoleteTech": "Ballistics",
 		"upgradesTo": "Composite Bowman",
 		"attackSound": "arrow"
 	},
@@ -660,7 +669,6 @@
 	{
 		"name": "Battering Ram",
 		"unitType": "Siege", // You might expect this to be a siege unit, but apparently it is not
-		"replaces": "Catapult",
 		"movement": 2,
 		"strength": 8,
 		"cost": 75,
@@ -679,7 +687,7 @@
 		"strength": 14,
 		"cost": 60,
 		"requiredTech": "Bronze Working",
-		"obsoleteTech": "Civil Service",
+		"obsoleteTech": "Metal Casting",
 		"upgradesTo": "Swordsman",
 		"attackSound": "metalhit"
 	},
@@ -906,7 +914,7 @@
 		"cost": 120,
 		"requiredTech": "Metal Casting",
 		"upgradesTo": "Longswordsman",
-		"obsoleteTech": "Steel",
+		"obsoleteTech": "Metallurgy",
 		"requiredResource": "Iron",
 		"hurryCostModifier": 20,
 		"attackSound": "metalhit"
@@ -997,7 +1005,7 @@
 		"strength": 10,
 		"cost": 75,
 		"requiredTech": "Cartography",
-		"uniques": ["May upgrade to [Rider] through ruins-like effects", "Never appears as a Barbarian unit","Ignores terrain cost","[+33]% Strength when stacked with [Settler]","[+33]% Strength <vs [Barbarian] units> <when defending>"],
+		"uniques": ["May upgrade to [Rider] through ruins-like effects", "Never appears as a Barbarian unit","Ignores terrain cost","[+33]% Strength <when stacked with a [Settler] unit>","[+33]% Strength <vs [Barbarian] units> <when defending>"],
 		"attackSound": "nonmetalhit",
 	},
 	
@@ -1216,7 +1224,7 @@
 		"cost": 200,
 		"requiredTech": "Metallurgy",
 		"requiredResource": "Horses",
-		"uniques": ["Starts with 30 experience", "Can move after attacking", "No defensive terrain bonus", "[-33]% Strength <vs cities> <when attacking>"],
+		"uniques": ["Comment [Starts with 30 experience]", "Can move after attacking", "No defensive terrain bonus", "[-33]% Strength <vs cities> <when attacking>"],
 		"promotions": ["Formation I"],
 		"attackSound": "horse"
 	},
@@ -1312,7 +1320,7 @@
 		"upgradesTo": "Nazgul-Fellbeast",
 		"cost": 80,
 		"uniques": ["Empire enters a [8]-turn Golden Age <by consuming this unit>", "[-10]% Strength for enemy [Military] units in adjacent [All] tiles", 
-			"[+15]% Strength bonus for [Military] units within [2] tiles", "May be upgraded with Fellbeasts", "Consumes [1] [Nazgul]", 
+			"[+15]% Strength bonus for [Military] units within [2] tiles", "Comment [May be upgraded with Fellbeasts]", "Consumes [1] [Nazgul]", 
 			"Can instantly construct a [Citadel] improvement <by consuming this unit>", "Great Person - [War]", "Unbuildable"],
 		  "movement": 3
 	},
@@ -1325,7 +1333,9 @@
 		"requiredResource": "Fellbeast",
 		"promotions": ["Beast"],
 		"uniques": ["Unable to capture cities","Nazgul", "Unbuildable",
-			"Consumes [1] [Nazgul]","[-40]% Strength <before the [Third Age]>", "Only available <with [Block]>"],
+			"Consumes [1] [Nazgul]",
+			"[-40]% Strength <during the [Second Age]>",
+			"Only available <with [Block]>"],
 		"movement": 3,
 		"cost": 120,
 	}

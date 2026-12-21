@@ -200,7 +200,7 @@
 		"occursOn": ["Tundra","Plains","Grassland","Hill"],
 		"uniques": [
 			"Rough terrain", "Vegetation",
-			"Provides a one-time Production bonus to the closest city when cut down",
+			"Comment [Provides a one-time Production bonus to the closest city when cut down]",
 			"Blocks line-of-sight from tiles at same elevation",
 			"A Region is formed with at least [30]% [Forest] tiles, with priority [3]",
 			"A Region is formed with at least [35]% [Forest] tiles and [Jungle] tiles, with priority [3]",
@@ -332,7 +332,7 @@
 		"movementCost": 1,
 		"unbuildable": false,
 		"occursOn": ["Plains","Grassland"],
-		"uniques": ["Doesn't generate naturally","Fresh water <for [Evil]>", "Nullifies all other stats this tile provides <for [Good]>"],
+		"uniques": ["Doesn't generate naturally","Fresh water <for [Evil] Civilizations>", "Nullifies all other stats this tile provides <for [Good] Civilizations>"],
 		"occursOn": ["Grassland","Plains","Desert","Tundra","Snow","Forest","Jungle","Hill","Flood plains","Marsh","Oasis"],
 		"defenceBonus": -0.15
 	},
@@ -527,11 +527,10 @@
 		"name": "Dead Marshes",
 		"type": "NaturalWonder",
 		"culture": 2,
-		"turnsInto": "Marsh",
 		"impassable": false,
 		"unbuildable": true,
 		"defenceBonus": -0.25,
-		"uniques": ["Nullifies all other stats this tile provides","Tile provides yield without assigned population","Occurs in groups of [3] to [5] tiles"],
+		"uniques": ["Nullifies all other stats this tile provides","Tile provides yield without assigned population","Occurs in groups of [3] to [5] tiles", "Becomes [Marsh] when adjacent to [Terrain]"],
 		"weight": 10
 	},
 	{
@@ -626,8 +625,7 @@
 		"production": 2,
 		"gold": 1,
 		"culture": 2,
-		"turnsInto": "Hill",
-		"uniques": ["Occurs in groups of [2] to [3] tiles"],
+		"uniques": ["Occurs in groups of [2] to [3] tiles", "Becomes [Hill] when adjacent to [Terrain]"],
 		"impassable": false,
 		"unbuildable": true,
 		"weight": 10

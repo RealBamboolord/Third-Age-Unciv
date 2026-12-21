@@ -2,7 +2,7 @@
 {
 		"name": "Evil",
 		"era": "Second Age",
-		"uniques": ["Only available <for [Evil]>","Free Social Policy"],
+		"uniques": ["Only available <for [Evil] Civilizations>","Free Social Policy"],
 		"policies": [
 			{
 				"name": "Vicious Training",
@@ -102,7 +102,7 @@
 				"column": 1
 			},
 			{
-				"name": "Improved Healing"
+				"name": "Improved Healing",
 				"requires": ["Healing"],
 				"uniques": ["Comment [All units instantly heal 50 HP]","Comment [Cooldown: 25 turns]","[All] units gain the [Heal 50] promotion <upon constructing [Healing Power]> <before adopting [Restoration]>","Instantly provides [1] [Tier 2 Power]","Only available <when above [3] [Tier 1 Power]>"],
 				"row": 2,
@@ -184,7 +184,7 @@
 	{
 		"name": "Good",
 		"era": "Second Age",
-		"uniques": ["Only available <for [Good]>","Free Social Policy"],
+		"uniques": ["Only available <for [Good] Civilizations>","Free Social Policy"],
 		"policies": [
 			{
 				"name": "Stand As One",
@@ -228,21 +228,21 @@
 			},
 			{
 				"name": "Blissful Harmony",
-				"uniques": ["[+1 Happiness] [in all cities]","Instantly provides [1] [Tier 1 Power]"]
+				"uniques": ["[+1 Happiness] [in all cities]","Instantly provides [1] [Tier 1 Power]"],
 				"row": 1,
 				"column": 5
 			},
 			{
 				"name": "Free People",
 				"requires": ["Blissful Harmony"],
-				"uniques": ["[+1 Happiness] [in all cities]","Instantly provides [1] [Tier 2 Power]","Only available <when above [3] [Tier 1 Power]>"]
+				"uniques": ["[+1 Happiness] [in all cities]","Instantly provides [1] [Tier 2 Power]","Only available <when above [3] [Tier 1 Power]>"],
 				"row": 2,
 				"column": 5
 			},
 			{
 				"name": "Gift of the Valar",
 				"requires": ["Free People"],
-				"uniques": ["[+1 Happiness] [in all cities]","Instantly provides [1] [Tier 3 Power]","Only available <when above [3] [Tier 2 Power]>"]
+				"uniques": ["[+1 Happiness] [in all cities]","Instantly provides [1] [Tier 3 Power]","Only available <when above [3] [Tier 2 Power]>"],
 				"row": 3,
 				"column": 5
 			},
@@ -275,7 +275,7 @@
 	{
 		"name": "Noldor Elves",
 		"era": "Second Age",
-		"uniques": ["Only available <for [Noldor Elves]>",],
+		"uniques": ["Only available <for [Noldor Elves] Civilizations>",],
 		"policies": [
 			{
 				"name": "Far Sight",
@@ -291,7 +291,7 @@
 			},
 			{
 				"name": "Wisdom of the Eldar",
-				"uniques": ["Only available <when above [5] [Tier 2 Power]>","All healing effects doubled", "New [All] units start with [15] Experience [in all cities]"],
+				"uniques": ["Only available <when above [5] [Tier 2 Power]>","All healing effects doubled", "New [All] units start with [15] XP [in all cities]"],
 				"row": 1,
 				"column": 5
 			},
@@ -316,7 +316,7 @@
 	{
 		"name": "Sindar Elves",
 		"era": "Second Age",
-		"uniques": ["Only available <for [Sindar Elves]>",],
+		"uniques": ["Only available <for [Sindar Elves] Civilizations>",],
 		"policies": [
 			{
 				"name": "Elven Swiftness",
@@ -357,7 +357,7 @@
 	{
 		"name": "Gondor",
 		"era": "Second Age",
-		"uniques": ["Only available <for [Gondor]>",],
+		"uniques": ["Only available <for [Gondor] Civilizations>",],
 		"policies": [
 			{
 				"name": "Beacons of Gondor",
@@ -398,7 +398,7 @@
 	{
 		"name": "Rohan",
 		"era": "Second Age",
-		"uniques": ["Only available <for [Rohan]>",],
+		"uniques": ["Only available <for [Rohan] Civilizations>",],
 		"policies": [
 			{
 				"name": "Muster the Rohirrim",
@@ -439,7 +439,7 @@
 	{
 		"name": "Arnor",
 		"era": "Second Age",
-		"uniques": ["Only available <for [Arnor]>",],
+		"uniques": ["Only available <for [Arnor] Civilizations>",],
 		"policies": [
 			{
 				"name": "Palantir Vision",
@@ -480,7 +480,7 @@
 	{
 		"name": "The Shire",
 		"era": "Second Age",
-		"uniques": ["Only available <for [The Shire]>",],
+		"uniques": ["Only available <for [The Shire] Civilizations>",],
 		"policies": [
 			{
 				"name": "Harmony Trade",
@@ -521,7 +521,7 @@
 	{
 		"name": "Dwarves",
 		"era": "Second Age",
-		"uniques": ["Only available <for [Dwarves]>",],
+		"uniques": ["Only available <for [Dwarves] Civilizations>",],
 		"policies": [
 			{
 				"name": "Dwarven Riches",
@@ -562,7 +562,7 @@
 	{
 		"name": "Angmar",
 		"era": "Second Age",
-		"uniques": ["Only available <for [Angmar]>",],
+		"uniques": ["Only available <for [Angmar] Civilizations>",],
 		"policies": [
 			{
 				"name": "Iron Marauders",
@@ -584,8 +584,8 @@
 			},
 			{
 				"name": "Dark Allegiance",
-				"uniques": ["Only available <when above [5] [Tier 1 Power]>","Gain a free [Courthouse] [in annexed cities]",
-            "Gain a free [Courthouse] [in puppeted cities]"],
+				"uniques": ["Only available <when above [5] [Tier 1 Power]>","Gain a free [Prison] [in annexed cities]",
+            "Gain a free [Prison] [in puppeted cities]"],
 				"row": 1,
 				"column": 7
 			},
@@ -604,7 +604,7 @@
 	{
 		"name": "Mordor",
 		"era": "Second Age",
-		"uniques": ["Only available <for [Mordor]>",],
+		"uniques": ["Only available <for [Mordor] Civilizations>",],
 		"policies": [
 			{
 				"name": "Eye of Sauron",
@@ -648,7 +648,7 @@
 	{
 		"name": "Isengard",
 		"era": "Second Age",
-		"uniques": ["Only available <for [Isengard]>",],
+		"uniques": ["Only available <for [Isengard] Civilizations>",],
 		"policies": [
 			{
 				"name": "Meat is back on the menu",
@@ -689,7 +689,7 @@
 		{
 		"name": "Goblins",
 		"era": "Second Age",
-		"uniques": ["Only available <for [Goblins]>",],
+		"uniques": ["Only available <for [Goblins] Civilizations>",],
 		"policies": [
 			{
 				"name": "Mighty Horde",
@@ -730,7 +730,7 @@
 	{
 		"name": "Harad",
 		"era": "Second Age",
-		"uniques": ["Only available <for [Harad]>",],
+		"uniques": ["Only available <for [Harad] Civilizations>",],
 		"policies": [
 			{
 				"name": "Unity of the Tribes",
@@ -771,7 +771,7 @@
 	{
 		"name": "Rhun",
 		"era": "Second Age",
-		"uniques": ["Only available <for [Rhun]>",],
+		"uniques": ["Only available <for [Rhun] Civilizations>",],
 		"policies": [
 			{
 				"name": "Scourge Riders",

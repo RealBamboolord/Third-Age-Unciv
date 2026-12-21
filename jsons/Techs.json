@@ -89,7 +89,7 @@
 				"name": "Trading",
 				"row": 8,
 				"prerequisites": ["Animal Husbandry","Carpentry"],
-				"uniques": ["[+1 Gold][in all cities]"],
+				"uniques": ["[+1 Gold] [in all cities]"],
 				"quote": "'The meek shall inherit the Earth, but not its mineral rights.' - J. Paul Getty"
 			},
 			{
@@ -169,7 +169,7 @@
 				"name": "Enchanting",
 				"row": 3,
 				"prerequisites": ["Calendar"],
-				"uniques": ["[+10]% Strength <vs [Evil] units> <for [Good]>","[+10]% Strength <vs [Good] units> <for [Evil]>"],
+				"uniques": ["[+10]% Strength <vs [Evil] units> <for [Good] Civilizations>","[+10]% Strength <vs [Good] units> <for [Evil] Civilizations>"],
 				"quote": "'There is only one good, knowledge, and one evil, ignorance.' - Socrates"
 			},
 			{
@@ -271,8 +271,8 @@
 			{
 				"name": "Sorcery",
 				"row": 2,
-				"prerequisites": ["Enchanting","Philosophy"],
-				"uniques": ["[+1 Gold, +1 Production, +3 Science] [in all cities","Free Social Policy"],
+				"prerequisites": ["Philosophy"],
+				"uniques": ["[+1 Gold, +1 Production, +3 Science] [in all cities]","Free Social Policy"],
 				"quote": "'I find the great thing in this world is not so much where we stand, as in what direction we are moving.' - Oliver Wendell Holmes"
 			},
 			{
@@ -326,13 +326,13 @@
 		{
 				"name": "Theology",
 				"row": 4,
-				"prerequisites": ["Philosophy","Sorcery","Poetry"],
+				"prerequisites": ["Sorcery","Poetry"],
 				"quote": "'Three things are necessary for the salvation of man: to know what he ought to believe; to know what he ought to desire; and to know what he ought to do' - St. Thomas Aquinas"
 			},
 			{
 				"name": "Civil Service",
 				"row": 7,
-				"prerequisites": ["Apprenticeship","Stirrup","Medicine"],
+				"prerequisites": ["Apprenticeship","Medicine"],
 				"uniques": ["Enables Open Borders agreements"],
 				"quote": "'The only thing that saves us from the bureaucracy is its inefficiency' - Eugene McCarthy"
 			},
@@ -382,7 +382,7 @@
 				"name": "Military Engineering",
 				"row": 11,
 				"prerequisites": ["Engineering","Siege Tactics"],
-				"uniques": ["[+100]% Production when constructing [Barracks] buildings [in all cities]","[+25]% Production when constructing [Military] units [in all cities]"],
+				"uniques": ["[+100]% Production when constructing [Training Grounds] buildings [in all cities]","[+25]% Production when constructing [Military] units [in all cities]"],
 				"quote": "'Measure what is measurable, and make measurable what is not so.' - Galileo Galilei"
 			},
 			{
@@ -418,7 +418,7 @@
 			{
 				"name": "Banking",
 				"row": 8,
-				"prerequisites": ["Civil Service","Guilds","Printing"],
+				"prerequisites": ["Guilds","Printing"],
 				"quote": "'Happiness: a good bank account, a good cook and a good digestion' - Jean Jacques Rousseau"
 			},
 			{
@@ -476,13 +476,6 @@
 				"prerequisites": ["Machinery","Metallurgy"],
 				"quote": "'The day when two army corps can annihilate each other in one second, all civilized nations, it is to be hoped, will recoil from war and discharge their troops.' - Alfred Nobel"
 			}
-			{
-				"name": "Future Tech",
-				"row": 5,
-				"prerequisites": ["Chemistry","Economics","Architecture","Navigation"],
-				"uniques": ["Who knows what the future holds?", "Can be continually researched"],
-				"quote": "'I think we agree, the past is over.' - George W. Bush"
-			},
 			],
 			},
 			{
@@ -496,7 +489,7 @@
 				"name": "Future Tech",
 				"row": 5,
 				"prerequisites": ["Alchemy","Economics","Architecture","Navigation"],
-				"uniques": ["Who knows what the future holds?", "Can be continually researched"],
+				"uniques": ["Comment [Who knows what the future holds?]", "Can be continually researched"],
 				"quote": "'I think we agree, the past is over.' - George W. Bush"
 			},
 			],
