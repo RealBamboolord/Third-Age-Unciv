@@ -61,12 +61,12 @@
     {
         "name": "Spotter",
         "movementType": "Air",
-        "uniques": ["Aircraft", "[+4] Sight", "Can see over obstacles"]
+        "uniques": ["Comment [Aircraft]", "[+4] Sight", "Can see over obstacles"]
     },
     {
         "name": "Bombardment",
         "movementType": "Air",
-        "uniques": ["Aircraft"]
+        "uniques": ["Comment [Aircraft]"]
     },
     {
         "name": "Spell",
@@ -93,5 +93,26 @@
             "No defensive terrain bonus","Can move after attacking","All tiles cost 1 movement","May travel on Water tiles without embarking",
             "[+100]% maintenance costs",
         ]
+    },
+    // Legacy Types
+    {
+        "name": "Melee",
+        "movementType": "Land"
+    },
+    {
+        "name": "Ranged",
+        "movementType": "Land"
+    },
+    {
+        "name": "Fighter",
+        "movementType": "Air"
+    },
+    {
+        "name": "Bomber",
+        "movementType": "Air"
+    },
+    {
+        "name": "Missile",
+        "movementType": "Air"
     },
 ]

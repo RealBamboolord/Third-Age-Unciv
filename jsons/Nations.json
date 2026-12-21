@@ -29,8 +29,8 @@
 		"outerColor": [2, 112, 11],
 		"innerColor": [224, 218, 157],
 		"uniqueName": "Horse Lords",
-		"uniqueText": "Starts with Animal Husbandry. +1 Movement for all Mounted units, double quantity of Horses and Horses provide +1 Food."
-		"uniques": ["Good","Starts with [Rohan] adopted","Starts with [Animal Husbandry]","[+1] Movement <for [Mounted] units>","Double quantity of [Horses] produced","[+1 Food] from every [Horses]"],
+		"uniqueText": "Starts with Animal Husbandry. +1 Movement for all Mounted units, double quantity of Horses and Horses provide +1 Food.",
+		"uniques": ["Good","Starts with [Rohan] adopted","Starts with [Animal Husbandry]","[+1] Movement <for [Mounted] units>","[+100]% [Horses] resource production","[+1 Food] from every [Horses]"],
 		"cities": ["Edoras","Helm's Deep","Snowbourn","Aldburg","Dunharrow","Grimslade","Fords of Isen","Gap of Rohan","Eastemnet","Eastfold","Westemnet","Folde","Westfold","The Wold","West-March","Minhiriath","Meduseld","Framsburg"]
 	},
 		{
@@ -85,8 +85,8 @@
 		"outerColor": [64, 64, 64],
 		"innerColor": [255,255,255],
 		"uniqueName": "The Voice of Saruman",
-		"uniqueText": "67% chance to earn 25 Gold and recruit a Barbarian unit from a conquered encampment. +25% Production towards Land units in capital. Capital can struck a Lighting Bolt (1 per Era) on the nearby enemies."
-		"uniques": ["Evil","When conquering an encampment, earn [25] Gold and recruit a Barbarian unit <with [67]% chance>","[+25]% Production when constructing [Land] units [in capital]","May cast a lightning bolt","Starts with [Isengard] adopted"],
+		"uniqueText": "67% chance to earn 25 Gold and recruit a Barbarian unit from a conquered encampment. +25% Production towards Land units in capital. Capital can struck a Lighting Bolt (1 per Era) on the nearby enemies.",
+		"uniques": ["Evil","When conquering an encampment, earn [25] Gold and recruit a Barbarian unit <with [67]% chance>","[+25]% Production when constructing [Land] units [in capital]","Comment [May cast a lightning bolt]","Starts with [Isengard] adopted"],
 		"cities": ["Isengard","Angrenost","Fords of Isen","Nan Curunir","Dol Baran","Angren River","Gwathlo","Methedras","Adorn","Wellinghall","Dunbog","Starkmoor","Pren Gwydh","Bonevales","Ral Methedras","Derndingle"]
 	},
 				{
@@ -198,7 +198,7 @@
 		"innerColor": [89, 88, 74],
 		"uniqueName": "Dwarven Riches",
 		"uniqueText": "+1 Production and +1 Gold from Strategic resources. Double quantity of all mined resources.",
-		"uniques": ["Good","Starts with [Dwarves] adopted","[+1 Gold, +1 Production] from every [Strategic resource]","Double quantity of [Salt] produced","Double quantity of [Silver] produced","Double quantity of [Gems] produced","Double quantity of [Gold Ore] produced","Double quantity of [Copper] produced","Double quantity of [Mithril] produced","Double quantity of [Iron] produced"],
+		"uniques": ["Good","Starts with [Dwarves] adopted","[+1 Gold, +1 Production] from every [Strategic resource]","[+100]% [Salt] resource production","[+100]% [Silver] resource production","[+100]% [Gems] resource production","[+100]% [Gold Ore] resource production","[+100]% [Copper] resource production","[+100]% [Mithril] resource production","[+100]% [Iron] resource production"],
 		"cities": ["Erebor","Esgaroth","Ered Luin","Iron Hills","Belegost","Nogrod","Azanulbizar","Redhorn","Tumunhazar","Khazad Dum","Glittering Caves","Mount Dolmed","Silver Tooth","Caradhras","Fanuidhol","Anghabar","Amon Rudh","Mickleburg","Gabilgathol"]
 	},
 								{
@@ -281,7 +281,7 @@
 		"innerColor": [101, 10, 18],
 		"uniqueName": "Desert Tribes",
 		"uniqueText": "Receive triple Gold from Barbarian encampments and pillaging Cities. +1 Production and +1 Food from every Ivory and +2 Culture from each Oasis.",
-		"uniques": ["Starts with [Harad] adopted","Evil","New [Haradrim Lancer] units start with [30] Experience [in all cities]","Receive triple Gold from Barbarian encampments and pillaging Cities","[+1 Production, +1 Food] from every [Ivory]","[+2 Culture] from every [Oasis]"],
+		"uniques": ["Starts with [Harad] adopted","Evil","New [Haradrim Lancer] units start with [30] XP [in all cities]","Receive [+200]% Gold from Barbarian encampments and pillaging Cities","[+1 Production, +1 Food] from every [Ivory]","[+2 Culture] from every [Oasis]"],
 		"cities": ["Harad","Haradwaith","Harondor","Far Harad","Sunland","Sutherland","Khand","Incanus","Harnen","Hasharin","Dalamyr","Karna","Badharkan","Hidar","Nafarat","Abrakan","Sunlending","Dharan"]
 	},
 	   {
@@ -364,7 +364,7 @@
 		"innerColor": [119, 39, 190],
 		"uniqueName": "The Road goes ever on",
 		"uniqueText": "-15% maintenance cost for buildings in all cities and +1 Happiness in cities on Grassland tiles. Roads cost 33% less maintenance and provide 1 Culture each during a Golden Age."
-		"uniques": ["Starts with [The Shire] adopted","Good","[+1 Happiness] in cities on [Grassland] tiles","[+1 Culture] from every [Road] <during a Golden Age>","[-50]% maintenance on road & railroads","[-15]% maintenance cost for buildings [in all cities]"],
+		"uniques": ["Starts with [The Shire] adopted","Good","[+1 Happiness] in cities on [Grassland] tiles","[+1 Culture] from every [Road] <during a Golden Age>","[-50]% maintenance on road & railroads","[-15]% maintenance cost for [all] buildings [in all cities]"],
 		"cities": ["Michel Delving","Tuckborough","Hobbiton","Waymoot","Bywater","Tookbank","Longbottom","Oatborton","Gamwich","Frogmorton","Whitfurrows","Brokenborings","Whitfurrows","Long Cleeve","Hardbottle","Whitwell","Scary","Dwaling","Little Delving","Overhill","Needlehole","Nobottle","Bucklebury","Crickhollow","Greenholm","Undertowers"]
 	},
 	//City-States
@@ -525,9 +525,9 @@
 		"adjective": ["Paths of the Dead"],
 		"cityStateType": "Paths of the Dead",
 		"uniques": [
-			"[-1] Movement <for [Dead Man of Dunharrow] units> <in [Enemy land] tiles>",
-			"[+20]% Strength <in [Friendly land] tiles>",
-			"[-20]% Strength <for [Dead Man of Dunharrow] units> <in [Friendly land] tiles>",
+			"[-1] Movement <for [Dead Man of Dunharrow] units> <in [Enemy Land] tiles>",
+			"[+20]% Strength <in [Friendly Land] tiles>",
+			"[-20]% Strength <for [Dead Man of Dunharrow] units> <in [Friendly Land] tiles>",
 		],
 
 		"declaringWar": "You leave us no choice. War it must be.",

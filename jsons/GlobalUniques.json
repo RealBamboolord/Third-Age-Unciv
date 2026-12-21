@@ -1,23 +1,23 @@
 {
 	"name": "Global uniques",
 	"uniques": [
-		"[-50]% growth [in all cities] <when between [-5] and [0] Happiness>",
-		"[-75]% growth [in all cities] <when between [-10] and [-6] Happiness>",
-		"Nullifies Growth [in all cities] <when below [-10] Happiness>",
-		"[-33]% [Production] [in all cities] <when below [-10] Happiness>",
-		"[-33]% Strength <for [All] units> <when below [-10] Happiness>",
-		"Cannot build [Settler] units <when below [-10] Happiness>",
-		"Rebel units may spawn <when below [-20] Happiness>",
+		"[-50]% growth [in all cities] <when between [-5] and [-1] [Happiness]>",
+		"[-75]% growth [in all cities] <when between [-10] and [-6] [Happiness]>",
+		"Nullifies Growth [in all cities] <when below [-10] [Happiness]>",
+		"[-33]% [Production] [in all cities] <when below [-10] [Happiness]>",
+		"[-33]% Strength <for [All] units> <when below [-10] [Happiness]>",
+		"Cannot build [Settler] units <when below [-10] [Happiness]>",
+		"Rebel units may spawn <when below [-20] [Happiness]>",
 		"Gain a free [RSupply] [in all cities]",
 		"[+1 Production, +1 Culture] from every [Ivory] <in [Desert] tiles> <in tiles without [Flood plains]>",
-		"[+1 Culture] from every [Ivory] <in [Desert] [Flood plains] tiles>",
+		"[+1 Culture] from every [Ivory] <in [{Desert} {Flood plains}] tiles>",
 		"[Melee] units gain the [Melee] promotion",
 		// POWERS 
 		"Instantly consumes [1] [Healing Cooldown] <upon turn end> <when above [0] [Healing Cooldown]>",
 		"Instantly provides [3] [Rallying Call Activate] <upon constructing [Rallying Call Power] [in all cities]>",
 		"Instantly consumes [1] [Rallying Call Activate] <upon turn end> <when above [0] [Rallying Call Activate]>",
 		"Instantly consumes [1] [Rallying Call Cooldown] <upon turn end> <when above [0] [Rallying Call Cooldown]>",
-		"Instantly consumes [1] [Battle Tower Cooldown] <upon turn end> <when above [0] [Battle Tower Cooldown]>"
+		"Instantly consumes [1] [Battle Tower Cooldown] <upon turn end> <when above [0] [Battle Tower Cooldown]>",
 		"Instantly consumes [1] [Summon Reinforcements Cooldown] <upon turn end> <when above [0] [Battle Tower Cooldown]>",
 		"Instantly provides [4] [Far Sight Activate] <upon constructing [Far Sight Power] [in all cities]>",
 		"Instantly consumes [1] [Far Sight Activate] <upon turn end> <when above [0] [Far Sight Activate]>",
@@ -64,6 +64,7 @@
 		"Instantly provides [2] [Blessing of the Serpent Activate] <upon constructing [Blessing of the Serpent Power] [in all cities]>",
 		"Instantly consumes [1] [Blessing of the Serpent Activate] <upon turn end> <when above [0] [Blessing of the Serpent Activate]>",
 		"Instantly consumes [1] [Blessing of the Serpent Cooldown] <upon turn end> <when above [0] [Blessing of the Serpent Cooldown]>",
-		
+		// Unit uniques
+		"New [Haradrim Lancer] units start with [30] XP [in all cities]"
 	]
 }

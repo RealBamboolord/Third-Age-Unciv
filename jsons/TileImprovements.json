@@ -9,7 +9,7 @@
 		"uniques": [
 			"Cannot be built on [Oasis] tiles",
 			"Can also be built on tiles adjacent to fresh water",
-			"[+1 Food] from [fresh water] tiles <after discovering [Irrigation]>",
+			"[+1 Food] from [Fresh water] tiles <after discovering [Irrigation]>",
 			"[+1 Food] from [non-fresh water] tiles <after discovering [Civil Service]>",
 			"Pillaging this improvement yields approximately [+18 Gold]"
 		],
@@ -235,7 +235,7 @@
 		"terrainsCanBeBuiltOn": ["Land"],
 		"production": 4,
 		"uniques": [
-			"Cannot be built on [Oasis] tiles","Great Improvement", "[+1 Production] <after discovering [Chemistry]>","Removes removable features when built", "Pillaging this improvement yields approximately [+20 Gold]"]
+			"Cannot be built on [Oasis] tiles","Great Improvement", "Removes removable features when built", "Pillaging this improvement yields approximately [+20 Gold]"]
 	},
 	{
 		"name": "Customs house",
